@@ -1,0 +1,5 @@
+# The built zip and Jade's .hmod go on the release, not in git
+out/
+*.zip
+instance/horizon-mods/*.hmod
+*.log
