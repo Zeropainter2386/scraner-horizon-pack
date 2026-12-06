@@ -14,12 +14,22 @@ and, added from GitHub in step 5 (optional, pick the ones you want):
 - **Voice Chat**: talk with players nearby on Scraner, also with Java players who use Simple Voice
   Chat; push to talk is Caps Lock
 
+## What you need
+- **The Horizon launcher**, version 0.2.109-mirror.3 or newer. A mirror.2 launcher updates itself;
+  an older one (0.2.108 or before) has to be downloaded again once.
+  Download it and set it up as Horizon's install guide says: https://playhorizon.dev/docs/install
+  Horizon's release page, with the launcher's downloads and what changed:
+  https://playhorizon.dev/releases
+- **Horizon Nightly 2026-12-04**. The launcher installs it for you; in its Versions list it's
+  called `nightly-2026-12-03-8c40222-mirror.1` (built Dec 4, commit 8c40222).
+
 ## Install
 1. Download `Scraner-Horizon-12-04.zip`. Don't unzip it.
 2. Open the Horizon launcher and drag the zip onto its window (or run
    `horizon-launcher instance import Scraner-Horizon-12-04.zip`).
    A new instance called "Scraner-Horizon-12-04" appears. Your other instances aren't touched.
-3. Select it, make sure it plays Nightly 2026-12-04, and press Play.
+3. Select it, make sure it plays Nightly 2026-12-04 (`nightly-2026-12-03-8c40222-mirror.1`),
+   and press Play.
 4. Multiplayer > Scraner > Join.
 
 ### 5. The native mods (optional)
