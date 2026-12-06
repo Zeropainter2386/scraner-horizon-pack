@@ -9,6 +9,13 @@ This pack only bundles other people's work, unchanged. Thanks to its authors.
 - Licence: CC BY-NC-SA 4.0 (`licenses/Jade-for-Horizon-LICENSE.md`; it is also inside the .hmod,
   with the full source). Non-commercial use only. The file is unmodified.
 
+## AppleSkin (Horizon) 1.1.1 (`horizon-mods/appleskin_hzn.hmod`)
+- Original mod: AppleSkin by squeek502, https://github.com/squeek502/AppleSkin (Unlicense)
+- Horizon port: AppleSkin-WASM by Iuaititi, https://github.com/iuaiti/AppleSkin-WASM
+  (release v1.1.1, file `appleskin_hzn_f1bb66f.hmod`, the build for Nightly 2026-11-22)
+- Licence: MIT (`licenses/AppleSkin-WASM-LICENSE.md`; the source is inside the .hmod).
+  The file is unmodified.
+
 ## Pack
 - Server entry for scraner.pmd.quest and these switches: put together for the Scraner server.
   No changes to any mod.
@@ -23,9 +30,6 @@ add each with Mods > Add from GitHub (README step 5). Their licences are in `lic
 - Mouse Tweaks for Horizon 1.2.1: https://github.com/Zeropainter2386/mousetweaks-horizon
   Mouse Tweaks by Ivan Molodetskikh (YaLTeR), BSD 3-Clause; Horizon port by MCRE-Mods
   (DeportedToHell); mod API rewrite by Zeropainter2386.
-- AppleSkin for Horizon 0.2.0: https://github.com/Zeropainter2386/appleskin-horizon
-  AppleSkin by squeek502 (Unlicense); Horizon port by soufied (MIT); mod API rewrite by
-  Zeropainter2386.
 - Zoomify for Horizon 1.2.0: https://github.com/Zeropainter2386/zoomify-horizon
   Zoomify by isXander (LGPL-3.0-or-later); Horizon port by voltzz900; mod API rewrite by
   Zeropainter2386.
