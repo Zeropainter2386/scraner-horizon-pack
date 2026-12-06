@@ -23,9 +23,17 @@ and, added from GitHub in step 5 (optional, pick the ones you want):
 4. Multiplayer > Scraner > Join.
 
 ### 5. The native mods (optional)
-Horizon can't carry native mods inside an instance zip, so these are added from GitHub. With the
-Scraner instance selected, open **Mods > Add from GitHub**, paste a link and confirm; repeat for
-each one you want:
+Horizon can't carry native mods inside an instance zip, so these come from GitHub.
+
+**The easy way: the install script.** Download it from the same release as the zip:
+`install-scraner-mods.cmd` on Windows, `install-scraner-mods.sh` on Linux or macOS. Close the
+launcher, then double-click the `.cmd` (or run `sh install-scraner-mods.sh`). It asks about each
+mod, installs the ones you pick into the Scraner instance and builds them, using the launcher's
+own commands. If the zip is in the same folder and you haven't dropped it in yet, it imports it
+first. Run it again later to update the mods.
+
+**By hand:** with the Scraner instance selected, open **Mods > Add from GitHub**, paste a link and
+confirm; repeat for each one you want:
 
 | Mod | Link |
 |---|---|
@@ -73,4 +81,5 @@ See `config/scraner-pack/CREDITS.md` inside the instance.
 
 `instance/` is what the zip holds (the server list, the mod switches, credits and licences),
 except the Jade and AppleSkin `.hmod` files, which the release attaches inside the zip. `tools/build_pack.py` builds the
-zip. Download the zip from [Releases](../../releases).
+zip. `install/` holds the install scripts for the native mods (attach both to the release next to
+the zip). Download the zip and the scripts from [Releases](../../releases).

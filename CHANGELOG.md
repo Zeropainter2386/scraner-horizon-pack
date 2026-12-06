@@ -8,6 +8,9 @@
 - README step 5: Customizable Player Models 0.4.1, Mouse Tweaks 1.3.0, Zoomify 1.3.0 (all for
   12-04), and new: **World Map 0.8.0** and **Horizon Voice Chat 2.0.1** (mute U, voice chat off/on
   Y, so its keys don't clash with CPM or World Map).
+- **Install script** (`install-scraner-mods.cmd` for Windows, `install-scraner-mods.sh` for Linux and
+  macOS, on the release): asks which native mods you want, adds them to the Scraner instance from
+  GitHub and builds them, with the launcher's own commands. It imports the zip first if needed.
 
 ## v2 (Nightly 2026-11-22, never released; folded into v3)
 - AppleSkin is now iuaiti's AppleSkin-WASM 1.1.1, inside the zip and on by default
