@@ -21,6 +21,13 @@ This pack bundles other people's work. Thanks to its authors.
   source unmodified. Replaced by iuaiti's own 12-04 release once there is one.
 - Licence: MIT (`licenses/AppleSkin-WASM-LICENSE.md`; the source is inside the .hmod).
 
+## Zoomify for Horizon 1.4.0 (`horizon-mods/zoomify.hmod`)
+- Original mod: Zoomify by isXander, https://github.com/isXander/Zoomify
+- Horizon port: voltzz900; mod API rewrite (a WebAssembly mod since 1.4.0) by Zeropainter2386,
+  https://github.com/Zeropainter2386/zoomify-horizon (release 1.4.0)
+- Licence: LGPL-3.0-or-later (`licenses/Zoomify-for-Horizon-LICENSE.md`; the source is inside the
+  .hmod).
+
 ## Pack
 - Server entry for scraner.pmd.quest and these switches: put together for the Scraner server.
 
@@ -34,9 +41,6 @@ add each with Mods > Add from GitHub (README step 5). Their licences are in `lic
 - Mouse Tweaks for Horizon 1.3.0: https://github.com/Zeropainter2386/mousetweaks-horizon
   Mouse Tweaks by Ivan Molodetskikh (YaLTeR), BSD 3-Clause; Horizon port by MCRE-Mods
   (DeportedToHell); mod API rewrite by Zeropainter2386.
-- Zoomify for Horizon 1.3.0: https://github.com/Zeropainter2386/zoomify-horizon
-  Zoomify by isXander (LGPL-3.0-or-later); Horizon port by voltzz900; mod API rewrite by
-  Zeropainter2386.
 - World Map 0.8.0: https://github.com/Zeropainter2386/worldmap-horizon
   World Map by Px228-Da-Da (MIT), https://github.com/Px228-Da-Da/horizon-worldmap; mod API
   rewrite by Zeropainter2386. Support the author: https://donatello.to/luminaaa

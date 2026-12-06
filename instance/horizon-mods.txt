@@ -1,2 +1,3 @@
 mod.jade:true
 mod.appleskin_hzn:true
+mod.zoomify:true

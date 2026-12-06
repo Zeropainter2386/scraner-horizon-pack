@@ -5,11 +5,11 @@ For Horizon **Nightly 2026-12-04** (Minecraft 26.3). It gives you a new Horizon 
 - **Jade**: a box at the top of the screen that names the block or mob you're looking at
 - **AppleSkin**: saturation, exhaustion and food previews on the food bar, and food values in
   item tooltips (by iuaiti)
+- **Zoomify**: smooth zoom (C), scroll zoom and a cinematic zoom (F6)
 
 and, added from GitHub in step 5 (optional, pick the ones you want):
 - **Customizable Player Models (CPM)**: custom player models, seen by and seeing Java CPM players
 - **Mouse Tweaks**: drag and wheel shortcuts in inventories
-- **Zoomify**: smooth zoom (C), scroll zoom and a cinematic zoom (F6)
 - **World Map**: a full screen map of what you've explored (M), a minimap, cave layers and waypoints
 - **Voice Chat**: talk with players nearby on Scraner, also with Java players who use Simple Voice
   Chat; push to talk is Caps Lock
@@ -49,7 +49,6 @@ confirm; repeat for each one you want:
 |---|---|
 | Customizable Player Models | `https://github.com/Zeropainter2386/cpm-horizon` |
 | Mouse Tweaks | `https://github.com/Zeropainter2386/mousetweaks-horizon` |
-| Zoomify | `https://github.com/Zeropainter2386/zoomify-horizon` |
 | World Map | `https://github.com/Zeropainter2386/worldmap-horizon` |
 | Voice Chat | `https://github.com/Zeropainter2386/horizon-voice-chat` |
 
@@ -71,8 +70,10 @@ Tips:
   your microphone, **Y** turns voice chat off and on. The status shows top right.
 - Each mod's settings are on Options > Mods.
 
-To turn Jade or AppleSkin off: delete its line (`mod.jade:true` or `mod.appleskin_hzn:true`) from
-`horizon-mods.txt` in the instance's folder.
+To turn Jade, AppleSkin or Zoomify off: delete its line (`mod.jade:true`, `mod.appleskin_hzn:true`
+or `mod.zoomify:true`) from `horizon-mods.txt` in the instance's folder. If you added the native
+Zoomify (1.3.0 or older) from GitHub before, remove it (Mods page, or delete `zoomify.hmod` and
+`zoomify.origin.json` from `horizon-native-mods\`) and Build once: the pack's Zoomify replaces it.
 
 ## Credits and licences
 - Jade by Snownee, Horizon port by rt-game-440 (CC BY-NC-SA 4.0, non-commercial); this pack's

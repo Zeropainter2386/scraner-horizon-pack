@@ -83,7 +83,6 @@ set /a DONE=0, FAILED=0
 for %%M in (
     "Customizable Player Models (J model, K others, G gestures)|https://github.com/Zeropainter2386/cpm-horizon"
     "Mouse Tweaks (inventory drags and wheel)|https://github.com/Zeropainter2386/mousetweaks-horizon"
-    "Zoomify (C zoom, F6 cinematic zoom)|https://github.com/Zeropainter2386/zoomify-horizon"
     "World Map (M map, N minimap)|https://github.com/Zeropainter2386/worldmap-horizon"
     "Voice Chat (Caps Lock talk, V menu, U mute, Y off/on)|https://github.com/Zeropainter2386/horizon-voice-chat"
 ) do (
