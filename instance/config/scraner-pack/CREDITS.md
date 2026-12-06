@@ -28,7 +28,7 @@ This pack bundles other people's work. Thanks to its authors.
 Horizon drops native mods when it imports an instance, so these are not inside this zip. Players
 add each with Mods > Add from GitHub (README step 5). Their licences are in `licenses/`.
 
-- Customizable Player Models for Horizon 0.4.0: https://github.com/Zeropainter2386/cpm-horizon
+- Customizable Player Models for Horizon 0.4.1: https://github.com/Zeropainter2386/cpm-horizon
   Customizable Player Models by tom5454 (MIT); cpm-core by Scrapper1824 (MIT); Horizon port by
   Zeropainter2386 (MIT). No player models are included.
 - Mouse Tweaks for Horizon 1.3.0: https://github.com/Zeropainter2386/mousetweaks-horizon

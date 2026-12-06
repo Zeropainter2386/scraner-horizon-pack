@@ -5,7 +5,7 @@
 - Jade: a 12-04 build of rt-game-440's 0.3.1 with the small changes offered upstream in
   rt-game-440/jade-horizon#40 (0.3.1 itself doesn't load on 12-04).
 - AppleSkin: iuaiti's AppleSkin-WASM 1.1.1 built for 12-04 from its commit 6d57a02, unmodified.
-- README step 5: Customizable Player Models 0.4.0, Mouse Tweaks 1.3.0, Zoomify 1.3.0 (all for
+- README step 5: Customizable Player Models 0.4.1, Mouse Tweaks 1.3.0, Zoomify 1.3.0 (all for
   12-04), and new: **World Map 0.8.0** and **Horizon Voice Chat 2.0.1** (mute U, voice chat off/on
   Y, so its keys don't clash with CPM or World Map).
 
