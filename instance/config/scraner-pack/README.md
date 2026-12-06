@@ -11,6 +11,8 @@ and, added from GitHub in step 5 (optional, pick the ones you want):
 - **Mouse Tweaks**: drag and wheel shortcuts in inventories
 - **Zoomify**: smooth zoom (C), scroll zoom and a cinematic zoom (F6)
 - **World Map**: a full screen map of what you've explored (M), a minimap, cave layers and waypoints
+- **Voice Chat**: talk with players nearby on Scraner, also with Java players who use Simple Voice
+  Chat; push to talk is Caps Lock
 
 ## Install
 1. Download `Scraner-Horizon-12-04.zip`. Don't unzip it.
@@ -31,6 +33,7 @@ each one you want:
 | Mouse Tweaks | `https://github.com/Zeropainter2386/mousetweaks-horizon` |
 | Zoomify | `https://github.com/Zeropainter2386/zoomify-horizon` |
 | World Map | `https://github.com/Zeropainter2386/worldmap-horizon` |
+| Voice Chat | `https://github.com/Zeropainter2386/horizon-voice-chat` |
 
 They aren't reviewed by the Horizon team, so the launcher asks you to allow native code once.
 Then **Mods > Build** and Play. (Command line:
@@ -46,6 +49,8 @@ Tips:
   **K** hides other players' models, **G** opens your model's gesture menu.
 - World Map: **M** opens the map, **N** shows or hides the minimap; its keys are in Options >
   Controls (World Map).
+- Voice Chat: hold **Caps Lock** to talk, **V** opens its menu (microphone, groups), **U** mutes
+  your microphone, **Y** turns voice chat off and on. The status shows top right.
 - Each mod's settings are on Options > Mods.
 
 To turn Jade or AppleSkin off: delete its line (`mod.jade:true` or `mod.appleskin_hzn:true`) from
@@ -60,5 +65,6 @@ To turn Jade or AppleSkin off: delete its line (`mod.jade:true` or `mod.appleski
   https://github.com/iuaiti/AppleSkin-WASM.
 - Zoomify by isXander (LGPL-3.0-or-later), Horizon port by voltzz900, mod API rewrite by Zeropainter2386.
 - World Map by Px228-Da-Da (MIT), mod API rewrite by Zeropainter2386.
+- Horizon Voice Chat by Nirokx (MIT), port to the mod API by Zeropainter2386.
 
 See `config/scraner-pack/CREDITS.md` inside the instance.

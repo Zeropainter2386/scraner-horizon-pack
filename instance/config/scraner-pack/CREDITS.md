@@ -40,3 +40,7 @@ add each with Mods > Add from GitHub (README step 5). Their licences are in `lic
 - World Map 0.8.0: https://github.com/Zeropainter2386/worldmap-horizon
   World Map by Px228-Da-Da (MIT), https://github.com/Px228-Da-Da/horizon-worldmap; mod API
   rewrite by Zeropainter2386. Support the author: https://donatello.to/luminaaa
+- Horizon Voice Chat 2.0.1: https://github.com/Zeropainter2386/horizon-voice-chat (release 2.0.1)
+  Horizon Voice Chat by Nirokx (MIT), https://github.com/Nirokx/horizon-voice-chat; port to the mod
+  API by Zeropainter2386. Works with servers running Simple Voice Chat (unofficial). Default keys:
+  push to talk Caps Lock, menu V, mute U, voice chat off/on Y.
