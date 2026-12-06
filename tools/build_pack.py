@@ -1,10 +1,13 @@
-"""Builds the instance zip players import: everything under instance/, with Jade's .hmod
-(downloaded by hand from https://github.com/rt-game-440/jade-horizon/releases/tag/v0.3.1 into
-instance/horizon-mods/jade.hmod; it is not kept in git), and AppleSkin's
-(appleskin_hzn_f1bb66f.hmod from https://github.com/iuaiti/AppleSkin-WASM/releases/tag/v1.1.1,
-saved as instance/horizon-mods/appleskin_hzn.hmod).
+"""Builds the instance zip players import: everything under instance/, with two .hmod files that
+are not kept in git:
+- instance/horizon-mods/jade.hmod: Jade built for Nightly 2026-12-04 from branch horizon-2026-12-04
+  (421bfa9) of https://github.com/Zeropainter2386/jade-horizon (rt-game-440/jade-horizon#40);
+  use rt-game-440's own 12-04 release instead once there is one.
+- instance/horizon-mods/appleskin_hzn.hmod: AppleSkin-WASM built for 12-04 from
+  https://github.com/iuaiti/AppleSkin-WASM commit 6d57a02 (unmodified); use iuaiti's own 12-04
+  release instead once there is one.
 
-Usage: python tools/build_pack.py out/Scraner-Horizon-11-22.zip
+Usage: python tools/build_pack.py out/Scraner-Horizon-12-04.zip
 """
 import hashlib, os, sys, zipfile
 
